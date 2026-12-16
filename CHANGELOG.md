@@ -7,6 +7,7 @@ All notable changes to this project are documented here, following
 ## [Unreleased]
 
 ### Added
+- `2026-12-16 21:00` The **title song** "Hüüsli-Jagd" (made with Suno) plays in the menu and during the game, with a **music on/off** button and a **volume** slider next to the language switch; sound effects stay separate
 - Hover over the version number to see when the game was last updated, in your own time zone, and how long ago
 
 ## [0.1.0] - 2026-09-30

@@ -140,6 +140,7 @@ Node ≥ 22 runs the ES-module engine directly; no install needed.
 ## Credits
 
 Rules, engine, CPU and UI by [freaxnx01](https://github.com/freaxnx01) with Claude Code.
+Music: title song "Hüüsli-Jagd" made with Suno (freaxnx01).
 Visual reference: a compact travel-edition board game seen tilted on a table. Not
 affiliated with Hasbro; "Monopoly" is their trademark and this is a different game.
 
