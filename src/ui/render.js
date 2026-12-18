@@ -19,6 +19,7 @@ import { cuesFor, highestSeq } from './cues.js';
 import { createDeed, openChooser, renderEnd } from './dialogs.js';
 import { el, esc } from './dom.js';
 import { langSwitcher } from './lang.js';
+import { musicControls } from './music-controls.js';
 import { renderLog } from './log.js';
 import { renderClock, renderPanel, renderRound } from './panel.js';
 import { createScene } from './scene.js';
@@ -123,7 +124,7 @@ function mount(root, state, key, startedAt) {
   labelSound();
   const leave = game.querySelector('.leave');
   leave.addEventListener('click', () => inst.opts.onLeave?.());
-  game.querySelector('.tools').appendChild(langSwitcher());
+  game.querySelector('.tools').append(musicControls(), langSwitcher());
   // The pinned deed is the nearer "close me" target, so Escape only reaches the leave
   // path when nothing is pinned. A merely-hovered deed doesn't count as "open" here —
   // it's not something the player deliberately opened, so it shouldn't cost them an

@@ -189,6 +189,9 @@ legend { font-family: var(--font-head); font-weight: 600; font-size: 15px; text-
 .status .clock.urgent { color: var(--danger); border-color: var(--danger); }
 .status .clock.done { background: var(--danger); color: #fff; border-color: var(--danger); }
 .tools { display: flex; gap: 8px; align-items: center; }
+.music-controls { display: inline-flex; gap: 8px; align-items: center; }
+.music-volume { width: 90px; accent-color: var(--ink); }
+.menu-head .lang-slot { display: flex; gap: 8px; align-items: center; }
 .game-main {
   display: grid;
   gap: 14px;

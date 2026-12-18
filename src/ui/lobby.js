@@ -10,6 +10,7 @@ import { EDITIONS } from '../engine/editions.js';
 import { t } from '../i18n.js';
 import { el, esc } from './dom.js';
 import { langSwitcher } from './lang.js';
+import { musicControls } from './music-controls.js';
 import { CPU_NAMES } from './menu.js';
 
 const MAX_SEATS = 4;
@@ -71,7 +72,7 @@ function screen(root, className) {
 
   function paint(html) {
     section.innerHTML = html;
-    section.querySelector('.lang-slot').appendChild(langSwitcher());
+    section.querySelector('.lang-slot').append(musicControls(), langSwitcher());
   }
 
   function tick(fn) {

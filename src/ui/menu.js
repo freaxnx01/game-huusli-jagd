@@ -7,6 +7,7 @@ import { t } from '../i18n.js';
 import { VERSION } from '../../version.js';
 import { el, esc } from './dom.js';
 import { langSwitcher } from './lang.js';
+import { musicControls } from './music-controls.js';
 import { randomName, randomNames } from './names.js';
 
 const STORAGE_KEY = 'hj.menu';
@@ -113,7 +114,7 @@ export function renderMenu(root, { onStart, onHost, onJoin, notice = '' }) {
   const menu = el('section', 'menu', html(prefs, notice));
   menu.dataset.screen = 'menu';
   root.appendChild(menu);
-  menu.querySelector('.lang-slot').appendChild(langSwitcher());
+  menu.querySelector('.lang-slot').append(musicControls(), langSwitcher());
 
   const edition = () => menu.querySelector('input[name=edition]:checked').value;
 

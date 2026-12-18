@@ -10,6 +10,7 @@ import { onLangChange, t } from './i18n.js';
 import { guestSession, hostSession } from './net/session.js';
 import { confirmDialog } from './ui/dialogs.js';
 import { renderGuestLobby, renderHostLobby } from './ui/lobby.js';
+import { getMusic } from './ui/music.js';
 import { renderMenu } from './ui/menu.js';
 import { render } from './ui/render.js';
 
@@ -151,4 +152,5 @@ function joinGame({ name, custom }) {
 }
 
 onLangChange(() => screen.redraw());
+getMusic(); // starts the background music after the first click or key press
 showMenu();
